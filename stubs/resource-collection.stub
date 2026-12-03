@@ -1,0 +1,17 @@
+package apiresources
+
+import (
+	"context"
+
+	resourcemodifier "github.com/toneflix/laravel-resource-modifier-go"
+)
+
+// {{ class }} shapes a collection of resources.
+type {{ class }} struct {
+	resourcemodifier.Collection
+}
+
+// ToArray returns the resolved resources sent under data.
+func ({{ class }}) ToArray(ctx context.Context, resources []any) []any {
+	return resources
+}

@@ -1,0 +1,13 @@
+package apiresources
+
+import "context"
+
+// {{ class }} transforms the wrapped value into its JSON shape.
+type {{ class }} struct {
+	Resource any
+}
+
+// ToArray returns the resource's JSON shape.
+func (r {{ class }}) ToArray(ctx context.Context) any {
+	return r.Resource
+}
