@@ -12,7 +12,7 @@ A [Laravel Go](https://go.laravel.com) package that lets you customize, remove o
 ## Requirements
 
 - Go 1.27 or newer
-- `go.laravel.com` v0.1
+- `go.laravel.com` v0.2
 
 ## Installation
 
